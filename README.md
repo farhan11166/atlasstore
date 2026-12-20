@@ -1,6 +1,6 @@
 # AtlasStore
 
-> 🎯 **Status: Feature Complete (Phases 1-12) — Distributed Object Storage Engine with Raft Consensus, Consistent Hashing, and Load Testing**
+> **Status: Feature Complete (Phases 1-12) — Distributed Object Storage Engine with Raft Consensus, Consistent Hashing, and Load Testing**
 
 > A distributed object storage platform built in Go — inspired by Amazon S3 and MinIO.
 
